@@ -1,0 +1,7 @@
+export { Header } from './Header'
+export { Logo } from './Logo'
+export { SocialIcon } from './SocialIcon'
+export { HeroSlider } from './HeroSlider'
+export { InfoCard } from './InfoCard'
+export { VideoCard } from './VideoCard'
+export { Footer } from './Footer'
