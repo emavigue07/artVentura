@@ -39,7 +39,6 @@ export interface Video {
 }
 
 export interface SiteContent {
-  logo: Logo
   social: SocialLinks
   slider: SliderSlide[]
   cards: Card[]

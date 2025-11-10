@@ -1,11 +1,6 @@
 import { SiteContent } from '@/types'
 
 export const content: SiteContent = {
-  logo: {
-    src: '/art_ventura.svg',
-    alt: 'ArtVentura Logo',
-    href: '/',
-  },
   social: {
     instagram: 'https://www.instagram.com/art.__.venture?igsh=MTFxcGh3bjM4bXRxOA==',
     spotify: 'https://open.spotify.com/episode/0oLLJE5P8OsQVomMeqRpdg',

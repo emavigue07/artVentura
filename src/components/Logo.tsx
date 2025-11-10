@@ -1,8 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import Image from 'next/image'
-import { content } from '@/data/content'
+import { ArtventuraLogo } from './icons/artventura-logo'
 
 interface LogoProps {
   size?: 'sm' | 'md' | 'lg'
@@ -13,27 +12,19 @@ interface LogoProps {
 export function Logo({
   size = 'md',
   className = '',
-  href = content.logo.href,
+  href = '/',
 }: LogoProps) {
   const sizeMap = {
-    sm: { width: 32, height: 32 },
-    md: { width: 40, height: 40 },
-    lg: { width: 50, height: 50 },
+    sm: { width: 112, height: 28 },
+    md: { width: 140, height: 35 },
+    lg: { width: 160, height: 40 },
   }
 
   const dimensions = sizeMap[size]
 
   return (
-    <Link href={href} className={`flex items-center ${className}`}>
-      <div className="relative" style={{ width: dimensions.width, height: dimensions.height }}>
-        <Image
-          src={content.logo.src}
-          alt={content.logo.alt}
-          fill
-          className="object-contain"
-          priority
-        />
-      </div>
+    <Link href={href} className={`flex items-center text-primary ${className}`}>
+      <ArtventuraLogo width={dimensions.width} height={dimensions.height} />
       <span className="ml-2 font-bold text-lg text-primary hidden sm:inline">ArtVentura</span>
     </Link>
   )
