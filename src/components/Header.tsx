@@ -21,7 +21,7 @@ export function Header() {
     <header className="bg-white shadow-md sticky top-0 z-50">
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
         {/* Logo */}
-        <Logo size="xs" href="/" />
+        <Logo href="/" className="w-[66px] h-auto" />
 
         {/* Desktop Navigation */}
         <div className="hidden md:flex items-center gap-8">
