@@ -7,11 +7,13 @@ import { content } from '@/data/content'
 interface LogoProps {
   size?: 'sm' | 'md' | 'lg'
   className?: string
+  href?: string
 }
 
 export function Logo({
   size = 'md',
   className = '',
+  href = content.logo.href,
 }: LogoProps) {
   const sizeMap = {
     sm: { width: 32, height: 32 },
@@ -22,7 +24,7 @@ export function Logo({
   const dimensions = sizeMap[size]
 
   return (
-    <Link href={content.logo.href} className={`flex items-center ${className}`}>
+    <Link href={href} className={`flex items-center ${className}`}>
       <div className="relative" style={{ width: dimensions.width, height: dimensions.height }}>
         <Image
           src={content.logo.src}
