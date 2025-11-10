@@ -60,28 +60,30 @@ export function Header() {
       </nav>
 
       {/* Mobile Menu */}
-      {menuOpen && (
-        <div className="md:hidden bg-gray-50 border-t">
-          <div className="px-4 py-4 space-y-3">
-            {navItems.map((item) => (
-              <Link
-                key={item.href}
-                href={item.href}
-                className="block py-2 text-gray-700 hover:text-primary transition-colors"
-                onClick={() => setMenuOpen(false)}
-                target={item.href.startsWith('http') ? '_blank' : undefined}
-                rel={item.href.startsWith('http') ? 'noopener noreferrer' : undefined}
-              >
-                {item.label}
-              </Link>
-            ))}
-            <div className="flex gap-4 pt-4 border-t">
-              <SocialIcon icon="instagram" href={content.social.instagram} />
-              <SocialIcon icon="spotify" href={content.social.spotify} />
-            </div>
+      <div
+        className={`md:hidden bg-gray-50 border-t transition-all duration-300 ease-in-out overflow-hidden ${
+          menuOpen ? 'max-h-screen opacity-100' : 'max-h-0 opacity-0'
+        }`}
+      >
+        <div className="px-4 py-4 space-y-3">
+          {navItems.map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              className="block py-2 text-gray-700 hover:text-primary transition-colors"
+              onClick={() => setMenuOpen(false)}
+              target={item.href.startsWith('http') ? '_blank' : undefined}
+              rel={item.href.startsWith('http') ? 'noopener noreferrer' : undefined}
+            >
+              {item.label}
+            </Link>
+          ))}
+          <div className="flex gap-4 pt-4 border-t">
+            <SocialIcon icon="instagram" href={content.social.instagram} />
+            <SocialIcon icon="spotify" href={content.social.spotify} />
           </div>
         </div>
-      )}
+      </div>
     </header>
   )
 }
