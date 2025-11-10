@@ -4,7 +4,7 @@ import Link from 'next/link'
 import Image from 'next/image'
 
 interface LogoProps {
-  size?: 'sm' | 'md' | 'lg'
+  size?: 'xs' | 'sm' | 'md' | 'lg'
   className?: string
   href?: string
 }
@@ -15,6 +15,7 @@ export function Logo({
   href = '/',
 }: LogoProps) {
   const sizeMap = {
+    xs: { width: 96, height: 24 },
     sm: { width: 112, height: 28 },
     md: { width: 140, height: 35 },
     lg: { width: 160, height: 40 },
