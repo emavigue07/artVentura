@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { ArtventuraLogo } from './icons/artventura-logo'
+import Image from 'next/image'
 
 interface LogoProps {
   size?: 'sm' | 'md' | 'lg'
@@ -24,8 +24,13 @@ export function Logo({
 
   return (
     <Link href={href} className={`flex items-center text-primary ${className}`}>
-      <ArtventuraLogo width={dimensions.width} height={dimensions.height} />
-      <span className="ml-2 font-bold text-lg text-primary hidden sm:inline">ArtVentura</span>
+      <Image
+        src="/images/art_ventura.svg"
+        alt="ArtVentura Logo"
+        width={dimensions.width}
+        height={dimensions.height}
+        priority
+      />
     </Link>
   )
 }
