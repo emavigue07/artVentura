@@ -19,9 +19,12 @@ export function Header() {
 
   return (
     <header className="bg-white shadow-md sticky top-0 z-50">
-      <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
-        {/* Logo */}
-        <Logo href="/" className="w-[56px] h-auto" />
+      <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-10 flex items-center justify-between">
+        {/* Logo and Title */}
+        <Link href="/" className="flex items-center gap-2 text-primary">
+          <Logo className="w-[56px] h-auto" />
+          <span className="font-bold text-lg">ArtVentura</span>
+        </Link>
 
         {/* Desktop Navigation */}
         <div className="hidden md:flex items-center gap-8">
