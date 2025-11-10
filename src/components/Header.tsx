@@ -9,7 +9,7 @@ import { content } from '@/data/content'
 const navItems = [
   { label: 'Sobre nosotros', href: '/sobre' },
   { label: 'Blog', href: '/blog' },
-  { label: 'ArtVentura', href: '/artventura' },
+  { label: 'ArtVentura', href: 'https://global.julianseditor.com/app/GD%3A4334770%3A2/?p=eyJyb29tSWQiOiIiLCJyb2xlSWQiOiI0MzM0NzcwIiwibmFtZSI6ImFydHZlbnR1cmUiLCJjb3JlVmVyIjoiMy4yMi43NytidWlsZC4yMDMiLCJtb2RlIjoiMSIsImdhbWVJZCI6IkdEOjQzMzQ3NzA6MiJ9&tap=1' },
 ]
 
 export function Header() {
@@ -30,6 +30,8 @@ export function Header() {
               key={item.href}
               href={item.href}
               className="text-gray-700 hover:text-primary transition-colors duration-300"
+              target={item.href.startsWith('http') ? '_blank' : undefined}
+              rel={item.href.startsWith('http') ? 'noopener noreferrer' : undefined}
             >
               {item.label}
             </Link>
@@ -67,6 +69,8 @@ export function Header() {
                 href={item.href}
                 className="block py-2 text-gray-700 hover:text-primary transition-colors"
                 onClick={() => setMenuOpen(false)}
+                target={item.href.startsWith('http') ? '_blank' : undefined}
+                rel={item.href.startsWith('http') ? 'noopener noreferrer' : undefined}
               >
                 {item.label}
               </Link>
