@@ -15,7 +15,7 @@ export const content: SiteContent = {
       id: 1,
       title: 'Bienvenido a ArtVentura',
       subtitle: 'Descubre la creación de un videojuego único',
-      image: '/images/slide1.jpg',
+      image: '/images/art_ventura_1.jpg',
       cta: { text: 'Ver más', href: '/sobre' },
     },
     {
