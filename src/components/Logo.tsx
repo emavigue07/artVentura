@@ -2,17 +2,14 @@
 
 import Link from 'next/link'
 import Image from 'next/image'
-import { Logo as LogoType } from '@/types'
-import { content } from '@/data/content'
 
-interface LogoProps extends Partial<LogoType> {
+interface LogoProps {
   size?: 'sm' | 'md' | 'lg'
   className?: string
+  href?: string
 }
 
 export function Logo({
-  src = content.logo.src,
-  alt = content.logo.alt,
   href = '/',
   size = 'md',
   className = '',
@@ -29,8 +26,8 @@ export function Logo({
     <Link href={href} className={`flex items-center ${className}`}>
       <div className="relative" style={{ width: dimensions.width, height: dimensions.height }}>
         <Image
-          src={src}
-          alt={alt}
+          src="/art_ventura.svg"
+          alt="ArtVentura Logo"
           fill
           className="object-contain"
           priority
