@@ -1,12 +1,21 @@
 import type { Metadata } from 'next';
+import { Inter } from 'next/font/google';
 import { Toaster } from '@/components/ui/toaster';
-import { Header } from '@/components/Header';
-import { Footer } from '@/components/Footer';
+import { Header, Footer } from '@/components';
 import './globals.css';
 
+const inter = Inter({ subsets: ['latin'] });
+
 export const metadata: Metadata = {
-  title: 'ArtVentura Hub',
-  description: 'An exploration of art, creativity, and adventure.',
+  title: 'ArtVentura | Videojuego Artístico',
+  description: 'Descubre ArtVentura, una experiencia inmersiva que mezcla arte visual con mecánicas de juego innovadoras.',
+  keywords: ['videojuego', 'arte', 'aventura', 'ArtVentura'],
+  openGraph: {
+    type: 'website',
+    locale: 'es_ES',
+    url: 'https://artventura.com',
+    siteName: 'ArtVentura',
+  },
 };
 
 export default function RootLayout({
@@ -15,14 +24,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Belleza&display=swap" rel="stylesheet" />
-        <link href="https://fonts.googleapis.com/css2?family=Alegreya&display=swap" rel="stylesheet" />
-      </head>
-      <body className="font-body antialiased">
+    <html lang="es" className={inter.className}>
+      <body>
         <div className="flex min-h-screen flex-col">
           <Header />
           <main className="flex-grow">{children}</main>
