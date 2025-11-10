@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "slider-1",
+      "description": "Abstract painting with vibrant colors",
+      "imageUrl": "https://images.unsplash.com/photo-1531056416665-266c4099c928?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMHBhaW50aW5nfGVufDB8fHx8MTc2MjcxNDE2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract painting"
+    },
+    {
+      "id": "slider-2",
+      "description": "A quiet artist's studio with works in progress",
+      "imageUrl": "https://images.unsplash.com/photo-1447758902204-48010b87c24d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhcnRpc3QlMjBzdHVkaW98ZW58MHx8fHwxNzYyNzM0ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "artist studio"
+    },
+    {
+      "id": "slider-3",
+      "description": "Close-up of a sculpture with intricate details",
+      "imageUrl": "https://images.unsplash.com/photo-1718202384734-6e0261cbc813?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzY3VscHR1cmUlMjBkZXRhaWx8ZW58MHx8fHwxNzYyNzM0ODA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sculpture detail"
+    },
+    {
+      "id": "video-1",
+      "description": "Thumbnail for a video about digital painting",
+      "imageUrl": "https://images.unsplash.com/photo-1744686909443-eb72a54de998?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkaWdpdGFsJTIwcGFpbnRpbmd8ZW58MHx8fHwxNzYyNzM0ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital painting"
+    },
+    {
+      "id": "video-2",
+      "description": "Thumbnail for a video about pottery making",
+      "imageUrl": "https://images.unsplash.com/photo-1695740630057-21ecb4027b1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwb3R0ZXJ5JTIwbWFraW5nfGVufDB8fHx8MTc2MjczNDgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pottery making"
+    },
+    {
+      "id": "video-3",
+      "description": "Thumbnail for a video about street art",
+      "imageUrl": "https://images.unsplash.com/photo-1611063158871-7dd3ed4a2ac8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdHJlZXQlMjBhcnR8ZW58MHx8fHwxNzYyNzI4MDkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "street art"
+    }
+  ]
 }
