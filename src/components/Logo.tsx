@@ -2,15 +2,14 @@
 
 import Link from 'next/link'
 import Image from 'next/image'
+import { content } from '@/data/content'
 
 interface LogoProps {
   size?: 'sm' | 'md' | 'lg'
   className?: string
-  href?: string
 }
 
 export function Logo({
-  href = '/',
   size = 'md',
   className = '',
 }: LogoProps) {
@@ -23,11 +22,11 @@ export function Logo({
   const dimensions = sizeMap[size]
 
   return (
-    <Link href={href} className={`flex items-center ${className}`}>
+    <Link href={content.logo.href} className={`flex items-center ${className}`}>
       <div className="relative" style={{ width: dimensions.width, height: dimensions.height }}>
         <Image
-          src="/art_ventura.svg"
-          alt="ArtVentura Logo"
+          src={content.logo.src}
+          alt={content.logo.alt}
           fill
           className="object-contain"
           priority
