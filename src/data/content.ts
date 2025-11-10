@@ -2,7 +2,7 @@ import { SiteContent } from '@/types'
 
 export const content: SiteContent = {
   logo: {
-    src: '/images/logo.svg',
+    src: '/images/art_ventura.svg',
     alt: 'ArtVentura Logo',
     href: '/',
   },

@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import { Logo as LogoType } from '@/types'
+import { content } from '@/data/content'
 
 interface LogoProps extends Partial<LogoType> {
   size?: 'sm' | 'md' | 'lg'
@@ -10,8 +11,8 @@ interface LogoProps extends Partial<LogoType> {
 }
 
 export function Logo({
-  src = '/images/logo.svg',
-  alt = 'Logo',
+  src = content.logo.src,
+  alt = content.logo.alt,
   href = '/',
   size = 'md',
   className = '',
