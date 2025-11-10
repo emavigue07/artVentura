@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     url: 'https://artventura.com',
     siteName: 'ArtVentura',
   },
+  icons: {
+    icon: '/artventura.ico',
+  },
 };
 
 export default function RootLayout({
