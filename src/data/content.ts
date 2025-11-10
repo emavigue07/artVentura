@@ -2,7 +2,7 @@ import { SiteContent } from '@/types'
 
 export const content: SiteContent = {
   logo: {
-    src: '/images/art_ventura.svg',
+    src: '/art_ventura.svg',
     alt: 'ArtVentura Logo',
     href: '/',
   },
@@ -15,7 +15,7 @@ export const content: SiteContent = {
       id: 1,
       title: 'Bienvenido a ArtVentura',
       subtitle: 'Descubre la creación de un videojuego único',
-      image: '/images/art_ventura_1.jpg',
+      image: '/art_ventura_1.jpg',
       cta: { text: 'Ver más', href: '/sobre' },
     },
     {
